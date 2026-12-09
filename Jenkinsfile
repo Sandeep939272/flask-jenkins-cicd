@@ -4,7 +4,7 @@ pipeline{
     stages{
         stage('build docker image'){
             steps{
-                bat 'docker build -t flask-jenkins1:v1 .'
+                bat 'docker build -t flask-jenkins2:v1 .'
                 }
         }
 
