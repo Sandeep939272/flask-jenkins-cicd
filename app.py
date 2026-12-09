@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return "Welcome to Flask Jenkins CI/CD Project04 !"
+    return "Welcome to Flask Jenkins CI/CD Project05 !"
 
 @app.route('/health')
 def health():
